@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
 	github.com/go-sql-driver/mysql v1.8.1
-	github.com/justtrackio/gosoline v0.71.0
+	github.com/justtrackio/gosoline v0.71.4-0.20261211071134-a4ff4f6cacb1
 	github.com/lib/pq v1.10.9
 	github.com/pressly/goose/v3 v3.19.2
 	github.com/stretchr/testify v1.12.1
